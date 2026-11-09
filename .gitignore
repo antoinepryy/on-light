@@ -3,3 +3,6 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Confidential files
+cours_claude/dossier_confidentiel/
