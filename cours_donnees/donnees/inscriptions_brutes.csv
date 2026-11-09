@@ -1,0 +1,19 @@
+name,email,age,city,signup_date,fee
+Alice Martin,alice.martin@mail.fr,34,Metz,2025-01-12,25
+bob durand,bob.durand@mail.fr,27,metz,2025-01-15,25
+  Chloé Bernard ,chloe.b@mail.fr,41, Nancy,2025-02-03,"25,5"
+David Petit,,19,Strasbourg,2025-02-10,15
+Emma Leroy,emma.leroy@mail.fr,,NANCY,2025-02-11,25
+Farid Haddad,farid.h@mail.fr,trente,Metz,2025-02-20,25
+Bob Durand,bob.durand@mail.fr,27,Metz,2025-01-15,25
+Gaëlle Morel,gaelle.morel@mail.fr,52,Épinal,,25
+Hugo Lambert,hugo.lambert@mail.fr,-3,Nancy,2025-03-01,15
+Inès Garcia,INES.GARCIA@MAIL.FR,23,strasbourg ,2025-03-04,15
+Jules Roux,jules.roux@mail.fr,38,Metz,2025-03-09,
+alice martin,alice.martin@mail.fr,34,Metz,2025-01-12,25
+Karim Benali,karim.benali@mail.fr,45,Nancy,2025-03-15,25
+Léa Fontaine,lea.fontaine@mail.fr,31,,2025-03-18,25
+Mathis Girard,mathis.girard@mail.fr,16,Épinal,2025-03-22,15
+Nora Vidal,nora.vidal@mail.fr,29,Strasbourg,2025-04-02,25
+Oscar Blanc,oscar.blanc@mail.fr,210,Metz,2025-04-05,25
+Pauline Faure,pauline.faure@mail.fr,36,Nancy,2025-04-11,25.0

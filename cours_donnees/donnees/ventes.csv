@@ -1,0 +1,661 @@
+date,order_id,city,category,product,quantity,unit_price
+2025-01-01,1001,Nancy,Jeux,Puzzle,1,16.0
+2025-01-01,1002,Metz,Jeux,Jeu de société,1,32.0
+2025-01-04,1003,Nancy,Jeux,Puzzle,2,16.0
+2025-01-07,1004,Strasbourg,Informatique,Clé USB,10,9.9
+2025-01-07,1005,Nancy,Jeux,Jeu de cartes,5,9.0
+2025-01-07,1006,Metz,Papeterie,Stylo,1,1.2
+2025-01-09,1007,Épinal,Livres,Roman,1,8.5
+2025-01-09,1008,Strasbourg,Livres,Dictionnaire,2,24.0
+2025-01-09,1009,Nancy,Livres,Dictionnaire,3,24.0
+2025-01-10,1010,Strasbourg,Papeterie,Agenda,2,12.0
+2025-01-11,1011,Metz,Informatique,Clavier,2,34.9
+2025-01-11,1012,Strasbourg,Livres,BD,10,14.5
+2025-01-15,1013,Metz,Livres,BD,4,14.5
+2025-01-15,1014,Strasbourg,Informatique,Casque,2,49.0
+2025-01-15,1015,Nancy,Livres,Roman,2,8.5
+2025-01-16,1016,Metz,Informatique,Souris,1,19.9
+2025-01-16,1017,Épinal,Jeux,Jeu de société,1,32.0
+2025-01-17,1018,Metz,Papeterie,Agenda,1,12.0
+2025-01-17,1019,Strasbourg,Informatique,Souris,1,19.9
+2025-01-18,1020,Strasbourg,Informatique,Clavier,1,34.9
+2025-01-18,1021,Strasbourg,Informatique,Casque,1,49.0
+2025-01-18,1022,Strasbourg,Informatique,Souris,1,19.9
+2025-01-20,1023,Strasbourg,Informatique,Clé USB,1,9.9
+2025-01-20,1024,Nancy,Livres,Manga,1,7.2
+2025-01-20,1025,Metz,Papeterie,Stylo,2,1.2
+2025-01-21,1026,Metz,Jeux,Jeu de cartes,3,9.0
+2025-01-21,1027,Metz,Informatique,Souris,1,19.9
+2025-01-22,1028,Strasbourg,Informatique,Casque,2,49.0
+2025-01-23,1029,Metz,Papeterie,Stylo,3,1.2
+2025-01-23,1030,Épinal,Papeterie,Cahier,1,3.5
+2025-01-24,1031,Metz,Livres,Manga,1,7.2
+2025-01-24,1032,Nancy,Livres,BD,2,14.5
+2025-01-25,1033,Strasbourg,Jeux,Jeu de société,2,32.0
+2025-01-25,1034,Épinal,Livres,BD,1,14.5
+2025-01-27,1035,Metz,Papeterie,Classeur,2,4.9
+2025-01-27,1036,Metz,Jeux,Jeu de société,4,32.0
+2025-01-27,1037,Nancy,Papeterie,Agenda,1,12.0
+2025-01-30,1038,Strasbourg,Livres,Roman,5,8.5
+2025-01-30,1039,Nancy,Jeux,Jeu de cartes,4,9.0
+2025-01-30,1040,Metz,Livres,Roman,1,8.5
+2025-01-31,1041,Nancy,Papeterie,Stylo,1,1.2
+2025-01-31,1042,Metz,Livres,Roman,1,8.5
+2025-02-01,1043,Metz,Papeterie,Classeur,1,4.9
+2025-02-01,1044,Épinal,Papeterie,Cahier,1,3.5
+2025-02-04,1045,Nancy,Livres,Manga,2,7.2
+2025-02-04,1046,Nancy,Informatique,Souris,1,19.9
+2025-02-06,1047,Épinal,Jeux,Jeu de cartes,1,9.0
+2025-02-07,1048,Strasbourg,Papeterie,Agenda,1,12.0
+2025-02-07,1049,Strasbourg,Papeterie,Classeur,1,4.9
+2025-02-08,1050,Nancy,Informatique,Casque,2,49.0
+2025-02-10,1051,Strasbourg,Papeterie,Classeur,1,4.9
+2025-02-12,1052,Metz,Informatique,Clé USB,4,9.9
+2025-02-12,1053,Strasbourg,Livres,Manga,2,7.2
+2025-02-12,1054,Épinal,Informatique,Clé USB,2,9.9
+2025-02-15,1055,Nancy,Informatique,Clé USB,1,9.9
+2025-02-15,1056,Metz,Informatique,Clé USB,1,9.9
+2025-02-18,1057,Metz,Jeux,Jeu de cartes,1,9.0
+2025-02-18,1058,Metz,Informatique,Souris,1,19.9
+2025-02-19,1059,Épinal,Informatique,Casque,1,49.0
+2025-02-20,1060,Nancy,Informatique,Clé USB,5,9.9
+2025-02-20,1061,Metz,Papeterie,Classeur,2,4.9
+2025-02-21,1062,Nancy,Informatique,Casque,1,49.0
+2025-02-21,1063,Strasbourg,Papeterie,Agenda,1,12.0
+2025-02-25,1064,Metz,Papeterie,Classeur,1,4.9
+2025-02-25,1065,Metz,Papeterie,Classeur,4,4.9
+2025-02-26,1066,Metz,Livres,Manga,1,7.2
+2025-02-27,1067,Nancy,Papeterie,Stylo,1,1.2
+2025-03-01,1068,Épinal,Livres,Manga,1,7.2
+2025-03-01,1069,Épinal,Papeterie,Cahier,2,3.5
+2025-03-04,1070,Strasbourg,Papeterie,Stylo,1,1.2
+2025-03-04,1071,Strasbourg,Informatique,Casque,1,49.0
+2025-03-06,1072,Metz,Informatique,Souris,4,19.9
+2025-03-06,1073,Metz,Papeterie,Agenda,2,12.0
+2025-03-07,1074,Metz,Informatique,Clé USB,3,9.9
+2025-03-07,1075,Nancy,Jeux,Jeu de cartes,3,9.0
+2025-03-08,1076,Metz,Livres,Manga,2,7.2
+2025-03-10,1077,Nancy,Livres,BD,1,14.5
+2025-03-11,1078,Strasbourg,Informatique,Casque,1,49.0
+2025-03-11,1079,Épinal,Informatique,Souris,1,19.9
+2025-03-12,1080,Strasbourg,Livres,Roman,1,8.5
+2025-03-13,1081,Metz,Informatique,Clé USB,1,9.9
+2025-03-14,1082,Nancy,Livres,Manga,3,7.2
+2025-03-15,1083,Nancy,Informatique,Casque,1,49.0
+2025-03-15,1084,Metz,Jeux,Jeu de société,2,32.0
+2025-03-15,1085,Épinal,Papeterie,Classeur,2,4.9
+2025-03-17,1086,Strasbourg,Jeux,Puzzle,2,16.0
+2025-03-19,1087,Metz,Jeux,Jeu de société,1,32.0
+2025-03-20,1088,Épinal,Jeux,Jeu de société,2,32.0
+2025-03-20,1089,Épinal,Jeux,Jeu de cartes,1,9.0
+2025-03-22,1090,Nancy,Papeterie,Cahier,2,3.5
+2025-03-25,1091,Nancy,Informatique,Clé USB,1,9.9
+2025-03-25,1092,Metz,Jeux,Jeu de cartes,1,9.0
+2025-03-25,1093,Strasbourg,Jeux,Jeu de société,1,32.0
+2025-03-27,1094,Épinal,Informatique,Casque,1,49.0
+2025-03-29,1095,Nancy,Informatique,Clavier,1,34.9
+2025-03-29,1096,Nancy,Informatique,Souris,1,19.9
+2025-03-31,1097,Strasbourg,Papeterie,Agenda,1,12.0
+2025-03-31,1098,Nancy,Jeux,Puzzle,1,16.0
+2025-04-01,1099,Metz,Papeterie,Cahier,1,3.5
+2025-04-02,1100,Nancy,Livres,BD,1,14.5
+2025-04-03,1101,Nancy,Livres,Manga,3,7.2
+2025-04-03,1102,Nancy,Livres,Dictionnaire,2,24.0
+2025-04-03,1103,Metz,Livres,Manga,1,7.2
+2025-04-04,1104,Strasbourg,Informatique,Casque,2,49.0
+2025-04-04,1105,Metz,Jeux,Jeu de société,1,32.0
+2025-04-05,1106,Strasbourg,Livres,BD,5,14.5
+2025-04-05,1107,Épinal,Livres,Roman,10,8.5
+2025-04-07,1108,Nancy,Papeterie,Stylo,1,1.2
+2025-04-08,1109,Metz,Papeterie,Cahier,1,3.5
+2025-04-08,1110,Épinal,Informatique,Casque,1,49.0
+2025-04-09,1111,Metz,Papeterie,Agenda,1,12.0
+2025-04-09,1112,Metz,Livres,Manga,1,7.2
+2025-04-10,1113,Nancy,Informatique,Clé USB,1,9.9
+2025-04-10,1114,Épinal,Livres,BD,2,14.5
+2025-04-10,1115,Nancy,Livres,Manga,5,7.2
+2025-04-11,1116,Metz,Livres,Roman,1,8.5
+2025-04-11,1117,Nancy,Jeux,Jeu de cartes,2,9.0
+2025-04-11,1118,Nancy,Papeterie,Stylo,1,1.2
+2025-04-12,1119,Nancy,Livres,BD,1,14.5
+2025-04-12,1120,Strasbourg,Jeux,Puzzle,2,16.0
+2025-04-14,1121,Metz,Papeterie,Stylo,1,1.2
+2025-04-14,1122,Metz,Livres,Dictionnaire,3,24.0
+2025-04-16,1123,Nancy,Informatique,Clavier,2,34.9
+2025-04-16,1124,Nancy,Jeux,Jeu de cartes,2,9.0
+2025-04-17,1125,Metz,Papeterie,Cahier,1,3.5
+2025-04-17,1126,Strasbourg,Papeterie,Stylo,1,1.2
+2025-04-17,1127,Strasbourg,Jeux,Jeu de société,4,32.0
+2025-04-19,1128,Metz,Jeux,Jeu de société,4,32.0
+2025-04-19,1129,Nancy,Jeux,Puzzle,1,16.0
+2025-04-19,1130,Strasbourg,Papeterie,Stylo,2,1.2
+2025-04-19,1131,Nancy,Jeux,Jeu de société,1,32.0
+2025-04-21,1132,Nancy,Livres,BD,5,14.5
+2025-04-21,1133,Metz,Papeterie,Agenda,1,12.0
+2025-04-21,1134,Strasbourg,Informatique,Souris,1,19.9
+2025-04-22,1135,Metz,Livres,Roman,2,8.5
+2025-04-22,1136,Nancy,Informatique,Casque,1,49.0
+2025-04-22,1137,Metz,Livres,Manga,1,7.2
+2025-04-23,1138,Nancy,Informatique,Souris,5,19.9
+2025-04-24,1139,Metz,Livres,BD,1,14.5
+2025-04-24,1140,Strasbourg,Jeux,Jeu de société,1,32.0
+2025-04-26,1141,Metz,Papeterie,Classeur,2,4.9
+2025-04-29,1142,Nancy,Livres,Roman,2,8.5
+2025-04-30,1143,Metz,Jeux,Jeu de cartes,10,9.0
+2025-04-30,1144,Strasbourg,Informatique,Souris,2,19.9
+2025-05-01,1145,Metz,Informatique,Clé USB,2,9.9
+2025-05-02,1146,Strasbourg,Informatique,Casque,1,49.0
+2025-05-03,1147,Metz,Jeux,Puzzle,1,16.0
+2025-05-03,1148,Metz,Papeterie,Stylo,4,1.2
+2025-05-05,1149,Nancy,Informatique,Souris,10,19.9
+2025-05-05,1150,Nancy,Informatique,Souris,1,19.9
+2025-05-06,1151,Épinal,Livres,Dictionnaire,1,24.0
+2025-05-06,1152,Metz,Papeterie,Classeur,1,4.9
+2025-05-06,1153,Épinal,Jeux,Puzzle,1,16.0
+2025-05-07,1154,Metz,Livres,Roman,1,8.5
+2025-05-07,1155,Épinal,Livres,BD,1,14.5
+2025-05-07,1156,Nancy,Livres,BD,1,14.5
+2025-05-08,1157,Strasbourg,Papeterie,Stylo,1,1.2
+2025-05-10,1158,Nancy,Livres,Roman,2,8.5
+2025-05-12,1159,Strasbourg,Informatique,Casque,1,49.0
+2025-05-12,1160,Metz,Livres,BD,1,14.5
+2025-05-13,1161,Strasbourg,Papeterie,Cahier,1,3.5
+2025-05-13,1162,Nancy,Livres,Roman,4,8.5
+2025-05-13,1163,Metz,Papeterie,Agenda,1,12.0
+2025-05-14,1164,Nancy,Papeterie,Classeur,1,4.9
+2025-05-15,1165,Nancy,Papeterie,Classeur,1,4.9
+2025-05-15,1166,Nancy,Livres,BD,4,14.5
+2025-05-15,1167,Nancy,Livres,Dictionnaire,2,24.0
+2025-05-16,1168,Metz,Informatique,Clé USB,1,9.9
+2025-05-16,1169,Metz,Livres,BD,1,14.5
+2025-05-16,1170,Metz,Jeux,Jeu de société,1,32.0
+2025-05-17,1171,Épinal,Jeux,Jeu de cartes,2,9.0
+2025-05-17,1172,Metz,Jeux,Jeu de société,5,32.0
+2025-05-17,1173,Épinal,Informatique,Souris,2,19.9
+2025-05-19,1174,Metz,Livres,Roman,1,8.5
+2025-05-20,1175,Strasbourg,Livres,Roman,2,8.5
+2025-05-20,1176,Strasbourg,Livres,BD,3,14.5
+2025-05-21,1177,Metz,Jeux,Jeu de société,1,32.0
+2025-05-22,1178,Metz,Informatique,Casque,5,49.0
+2025-05-22,1179,Nancy,Informatique,Casque,2,49.0
+2025-05-22,1180,Strasbourg,Livres,Roman,2,8.5
+2025-05-23,1181,Strasbourg,Livres,Manga,1,7.2
+2025-05-24,1182,Nancy,Jeux,Jeu de société,1,32.0
+2025-05-24,1183,Strasbourg,Informatique,Souris,1,19.9
+2025-05-26,1184,Metz,Livres,Roman,1,8.5
+2025-05-26,1185,Nancy,Informatique,Clavier,2,34.9
+2025-05-26,1186,Nancy,Livres,Manga,1,7.2
+2025-05-27,1187,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-05-27,1188,Strasbourg,Informatique,Souris,2,19.9
+2025-05-27,1189,Nancy,Informatique,Casque,3,49.0
+2025-05-28,1190,Strasbourg,Jeux,Jeu de société,1,32.0
+2025-05-29,1191,Metz,Jeux,Puzzle,1,16.0
+2025-05-30,1192,Nancy,Livres,Roman,3,8.5
+2025-05-31,1193,Nancy,Informatique,Clavier,4,34.9
+2025-06-02,1194,Metz,Informatique,Clé USB,2,9.9
+2025-06-02,1195,Metz,Papeterie,Cahier,4,3.5
+2025-06-03,1196,Metz,Jeux,Jeu de cartes,1,9.0
+2025-06-03,1197,Nancy,Papeterie,Cahier,3,3.5
+2025-06-03,1198,Metz,Jeux,Jeu de société,1,32.0
+2025-06-05,1199,Nancy,Jeux,Jeu de cartes,2,9.0
+2025-06-05,1200,Metz,Informatique,Clé USB,2,9.9
+2025-06-06,1201,Nancy,Jeux,Puzzle,1,16.0
+2025-06-07,1202,Strasbourg,Papeterie,Cahier,1,3.5
+2025-06-10,1203,Metz,Informatique,Clavier,10,34.9
+2025-06-10,1204,Strasbourg,Livres,Dictionnaire,2,24.0
+2025-06-11,1205,Metz,Jeux,Jeu de société,4,32.0
+2025-06-11,1206,Nancy,Informatique,Casque,5,49.0
+2025-06-12,1207,Strasbourg,Jeux,Puzzle,2,16.0
+2025-06-13,1208,Épinal,Livres,Dictionnaire,2,24.0
+2025-06-13,1209,Metz,Papeterie,Classeur,2,4.9
+2025-06-14,1210,Metz,Livres,Dictionnaire,3,24.0
+2025-06-14,1211,Metz,Papeterie,Classeur,1,4.9
+2025-06-16,1212,Metz,Livres,Manga,1,7.2
+2025-06-16,1213,Strasbourg,Jeux,Puzzle,2,16.0
+2025-06-16,1214,Metz,Livres,BD,2,14.5
+2025-06-18,1215,Épinal,Livres,Dictionnaire,1,24.0
+2025-06-18,1216,Nancy,Livres,Dictionnaire,1,24.0
+2025-06-19,1217,Metz,Informatique,Clavier,2,34.9
+2025-06-19,1218,Metz,Jeux,Jeu de société,1,32.0
+2025-06-19,1219,Nancy,Livres,Manga,1,7.2
+2025-06-20,1220,Metz,Jeux,Jeu de société,1,32.0
+2025-06-21,1221,Strasbourg,Jeux,Jeu de société,2,32.0
+2025-06-21,1222,Strasbourg,Jeux,Jeu de cartes,2,9.0
+2025-06-21,1223,Nancy,Livres,BD,1,14.5
+2025-06-23,1224,Nancy,Jeux,Jeu de société,1,32.0
+2025-06-24,1225,Strasbourg,Papeterie,Cahier,2,3.5
+2025-06-25,1226,Strasbourg,Jeux,Jeu de cartes,1,9.0
+2025-06-25,1227,Nancy,Informatique,Clavier,1,34.9
+2025-06-25,1228,Metz,Papeterie,Classeur,1,4.9
+2025-06-26,1229,Nancy,Informatique,Souris,1,19.9
+2025-06-26,1230,Strasbourg,Jeux,Puzzle,2,16.0
+2025-06-26,1231,Strasbourg,Papeterie,Agenda,1,12.0
+2025-06-28,1232,Strasbourg,Informatique,Souris,3,19.9
+2025-06-28,1233,Épinal,Livres,BD,1,14.5
+2025-06-30,1234,Strasbourg,Jeux,Puzzle,1,16.0
+2025-07-01,1235,Nancy,Jeux,Puzzle,1,16.0
+2025-07-02,1236,Nancy,Papeterie,Agenda,2,12.0
+2025-07-03,1237,Strasbourg,Informatique,Clavier,2,34.9
+2025-07-03,1238,Strasbourg,Papeterie,Agenda,1,12.0
+2025-07-04,1239,Nancy,Livres,BD,1,14.5
+2025-07-05,1240,Nancy,Informatique,Clé USB,1,9.9
+2025-07-05,1241,Nancy,Jeux,Puzzle,2,16.0
+2025-07-05,1242,Nancy,Informatique,Casque,1,49.0
+2025-07-07,1243,Nancy,Informatique,Souris,3,19.9
+2025-07-07,1244,Nancy,Informatique,Casque,4,49.0
+2025-07-08,1245,Strasbourg,Informatique,Clé USB,1,9.9
+2025-07-09,1246,Épinal,Jeux,Puzzle,2,16.0
+2025-07-09,1247,Strasbourg,Jeux,Puzzle,1,16.0
+2025-07-10,1248,Strasbourg,Informatique,Casque,2,49.0
+2025-07-12,1249,Nancy,Papeterie,Agenda,4,12.0
+2025-07-12,1250,Strasbourg,Papeterie,Stylo,2,1.2
+2025-07-12,1251,Nancy,Jeux,Jeu de cartes,2,9.0
+2025-07-14,1252,Metz,Livres,Manga,10,7.2
+2025-07-15,1253,Nancy,Informatique,Souris,5,19.9
+2025-07-16,1254,Metz,Livres,Dictionnaire,5,24.0
+2025-07-17,1255,Nancy,Livres,Dictionnaire,1,24.0
+2025-07-18,1256,Nancy,Jeux,Jeu de société,2,32.0
+2025-07-18,1257,Metz,Papeterie,Stylo,1,1.2
+2025-07-19,1258,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-07-22,1259,Metz,Papeterie,Agenda,4,12.0
+2025-07-22,1260,Metz,Jeux,Jeu de société,2,32.0
+2025-07-22,1261,Nancy,Papeterie,Agenda,1,12.0
+2025-07-23,1262,Strasbourg,Papeterie,Classeur,1,4.9
+2025-07-23,1263,Metz,Jeux,Jeu de cartes,2,9.0
+2025-07-24,1264,Metz,Livres,Dictionnaire,2,24.0
+2025-07-24,1265,Nancy,Livres,Dictionnaire,5,24.0
+2025-07-25,1266,Metz,Livres,BD,1,14.5
+2025-07-26,1267,Strasbourg,Livres,Dictionnaire,1,24.0
+2025-07-28,1268,Metz,Livres,Manga,4,7.2
+2025-07-29,1269,Metz,Jeux,Jeu de cartes,1,9.0
+2025-07-30,1270,Nancy,Informatique,Clavier,2,34.9
+2025-07-31,1271,Nancy,Papeterie,Cahier,1,3.5
+2025-07-31,1272,Nancy,Papeterie,Classeur,2,4.9
+2025-07-31,1273,Strasbourg,Jeux,Jeu de cartes,1,9.0
+2025-08-02,1274,Metz,Papeterie,Stylo,1,1.2
+2025-08-04,1275,Nancy,Papeterie,Stylo,5,1.2
+2025-08-05,1276,Nancy,Papeterie,Agenda,4,12.0
+2025-08-05,1277,Metz,Informatique,Clé USB,1,9.9
+2025-08-05,1278,Nancy,Papeterie,Stylo,2,1.2
+2025-08-06,1279,Metz,Papeterie,Agenda,4,12.0
+2025-08-07,1280,Nancy,Papeterie,Stylo,1,1.2
+2025-08-07,1281,Nancy,Livres,Manga,1,7.2
+2025-08-08,1282,Nancy,Livres,BD,1,14.5
+2025-08-08,1283,Nancy,Papeterie,Stylo,2,1.2
+2025-08-08,1284,Strasbourg,Jeux,Puzzle,10,16.0
+2025-08-08,1285,Strasbourg,Jeux,Jeu de cartes,2,9.0
+2025-08-09,1286,Metz,Jeux,Puzzle,2,16.0
+2025-08-09,1287,Strasbourg,Livres,Roman,1,8.5
+2025-08-11,1288,Metz,Livres,Manga,4,7.2
+2025-08-11,1289,Nancy,Papeterie,Agenda,1,12.0
+2025-08-11,1290,Metz,Papeterie,Stylo,1,1.2
+2025-08-11,1291,Nancy,Livres,Dictionnaire,1,24.0
+2025-08-11,1292,Nancy,Papeterie,Cahier,1,3.5
+2025-08-12,1293,Metz,Papeterie,Agenda,2,12.0
+2025-08-12,1294,Strasbourg,Papeterie,Stylo,1,1.2
+2025-08-13,1295,Strasbourg,Jeux,Jeu de société,3,32.0
+2025-08-13,1296,Strasbourg,Papeterie,Stylo,1,1.2
+2025-08-13,1297,Nancy,Informatique,Souris,1,19.9
+2025-08-13,1298,Strasbourg,Jeux,Jeu de cartes,1,9.0
+2025-08-14,1299,Nancy,Informatique,Clé USB,1,9.9
+2025-08-14,1300,Metz,Papeterie,Agenda,2,12.0
+2025-08-14,1301,Strasbourg,Papeterie,Stylo,1,1.2
+2025-08-14,1302,Strasbourg,Jeux,Puzzle,1,16.0
+2025-08-14,1303,Metz,Papeterie,Cahier,2,3.5
+2025-08-14,1304,Épinal,Jeux,Puzzle,1,16.0
+2025-08-15,1305,Nancy,Papeterie,Classeur,1,4.9
+2025-08-15,1306,Metz,Papeterie,Classeur,5,4.9
+2025-08-15,1307,Nancy,Papeterie,Classeur,1,4.9
+2025-08-15,1308,Metz,Papeterie,Agenda,2,12.0
+2025-08-18,1309,Metz,Papeterie,Classeur,1,4.9
+2025-08-19,1310,Nancy,Papeterie,Cahier,1,3.5
+2025-08-19,1311,Nancy,Papeterie,Agenda,1,12.0
+2025-08-19,1312,Strasbourg,Papeterie,Cahier,10,3.5
+2025-08-19,1313,Strasbourg,Papeterie,Cahier,2,3.5
+2025-08-19,1314,Metz,Papeterie,Agenda,3,12.0
+2025-08-20,1315,Strasbourg,Papeterie,Cahier,3,3.5
+2025-08-20,1316,Metz,Papeterie,Agenda,1,12.0
+2025-08-20,1317,Strasbourg,Papeterie,Classeur,3,4.9
+2025-08-20,1318,Nancy,Livres,Manga,1,7.2
+2025-08-21,1319,Strasbourg,Jeux,Jeu de cartes,2,9.0
+2025-08-21,1320,Metz,Papeterie,Stylo,2,1.2
+2025-08-21,1321,Strasbourg,Papeterie,Stylo,1,1.2
+2025-08-21,1322,Metz,Papeterie,Agenda,1,12.0
+2025-08-22,1323,Strasbourg,Livres,Roman,3,8.5
+2025-08-23,1324,Nancy,Livres,Roman,10,8.5
+2025-08-23,1325,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-08-25,1326,Nancy,Jeux,Jeu de société,2,32.0
+2025-08-25,1327,Strasbourg,Papeterie,Cahier,1,3.5
+2025-08-25,1328,Metz,Informatique,Casque,3,49.0
+2025-08-26,1329,Strasbourg,Jeux,Jeu de cartes,3,9.0
+2025-08-26,1330,Strasbourg,Informatique,Clavier,2,34.9
+2025-08-26,1331,Nancy,Papeterie,Cahier,2,3.5
+2025-08-27,1332,Nancy,Papeterie,Stylo,4,1.2
+2025-08-27,1333,Strasbourg,Papeterie,Classeur,1,4.9
+2025-08-27,1334,Strasbourg,Papeterie,Stylo,3,1.2
+2025-08-28,1335,Strasbourg,Papeterie,Cahier,1,3.5
+2025-08-28,1336,Metz,Informatique,Clé USB,4,9.9
+2025-08-28,1337,Strasbourg,Papeterie,Classeur,2,4.9
+2025-08-28,1338,Metz,Papeterie,Agenda,5,12.0
+2025-08-29,1339,Metz,Papeterie,Stylo,2,1.2
+2025-08-29,1340,Nancy,Papeterie,Agenda,2,12.0
+2025-08-29,1341,Metz,Livres,Manga,2,7.2
+2025-08-30,1342,Strasbourg,Papeterie,Agenda,10,12.0
+2025-09-01,1343,Épinal,Papeterie,Stylo,1,1.2
+2025-09-01,1344,Strasbourg,Papeterie,Stylo,2,1.2
+2025-09-01,1345,Metz,Papeterie,Agenda,2,12.0
+2025-09-01,1346,Nancy,Papeterie,Stylo,2,1.2
+2025-09-02,1347,Strasbourg,Jeux,Puzzle,1,16.0
+2025-09-02,1348,Nancy,Papeterie,Agenda,1,12.0
+2025-09-02,1349,Metz,Papeterie,Agenda,1,12.0
+2025-09-02,1350,Metz,Informatique,Souris,1,19.9
+2025-09-04,1351,Nancy,Papeterie,Cahier,3,3.5
+2025-09-04,1352,Nancy,Papeterie,Cahier,10,3.5
+2025-09-04,1353,Nancy,Livres,BD,4,14.5
+2025-09-05,1354,Strasbourg,Papeterie,Stylo,1,1.2
+2025-09-05,1355,Strasbourg,Papeterie,Agenda,2,12.0
+2025-09-06,1356,Strasbourg,Jeux,Jeu de société,10,32.0
+2025-09-06,1357,Épinal,Papeterie,Cahier,5,3.5
+2025-09-06,1358,Metz,Papeterie,Agenda,1,12.0
+2025-09-06,1359,Strasbourg,Papeterie,Cahier,10,3.5
+2025-09-06,1360,Nancy,Papeterie,Stylo,1,1.2
+2025-09-06,1361,Strasbourg,Informatique,Souris,2,19.9
+2025-09-08,1362,Nancy,Jeux,Jeu de société,1,32.0
+2025-09-08,1363,Strasbourg,Jeux,Jeu de société,2,32.0
+2025-09-08,1364,Metz,Livres,Dictionnaire,3,24.0
+2025-09-09,1365,Metz,Papeterie,Classeur,2,4.9
+2025-09-09,1366,Metz,Jeux,Jeu de cartes,2,9.0
+2025-09-09,1367,Strasbourg,Papeterie,Stylo,5,1.2
+2025-09-09,1368,Nancy,Papeterie,Cahier,1,3.5
+2025-09-09,1369,Épinal,Papeterie,Agenda,10,12.0
+2025-09-09,1370,Metz,Papeterie,Cahier,1,3.5
+2025-09-10,1371,Nancy,Papeterie,Cahier,2,3.5
+2025-09-10,1372,Strasbourg,Livres,BD,1,14.5
+2025-09-10,1373,Strasbourg,Papeterie,Agenda,2,12.0
+2025-09-11,1374,Strasbourg,Informatique,Clavier,1,34.9
+2025-09-11,1375,Épinal,Papeterie,Stylo,1,1.2
+2025-09-11,1376,Metz,Papeterie,Stylo,4,1.2
+2025-09-11,1377,Nancy,Papeterie,Classeur,1,4.9
+2025-09-11,1378,Metz,Livres,Dictionnaire,1,24.0
+2025-09-11,1379,Metz,Jeux,Puzzle,2,16.0
+2025-09-12,1380,Metz,Papeterie,Cahier,2,3.5
+2025-09-12,1381,Metz,Papeterie,Cahier,1,3.5
+2025-09-12,1382,Nancy,Livres,Dictionnaire,10,24.0
+2025-09-12,1383,Strasbourg,Papeterie,Stylo,2,1.2
+2025-09-12,1384,Metz,Informatique,Souris,4,19.9
+2025-09-13,1385,Nancy,Livres,BD,3,14.5
+2025-09-13,1386,Nancy,Papeterie,Cahier,1,3.5
+2025-09-13,1387,Strasbourg,Papeterie,Classeur,2,4.9
+2025-09-13,1388,Nancy,Papeterie,Agenda,1,12.0
+2025-09-13,1389,Épinal,Livres,Dictionnaire,1,24.0
+2025-09-13,1390,Nancy,Papeterie,Classeur,10,4.9
+2025-09-15,1391,Metz,Papeterie,Cahier,1,3.5
+2025-09-16,1392,Nancy,Informatique,Casque,1,49.0
+2025-09-16,1393,Metz,Livres,BD,5,14.5
+2025-09-16,1394,Metz,Papeterie,Stylo,1,1.2
+2025-09-16,1395,Épinal,Papeterie,Stylo,1,1.2
+2025-09-16,1396,Strasbourg,Papeterie,Classeur,2,4.9
+2025-09-16,1397,Metz,Papeterie,Cahier,1,3.5
+2025-09-18,1398,Metz,Papeterie,Cahier,1,3.5
+2025-09-18,1399,Metz,Papeterie,Cahier,1,3.5
+2025-09-18,1400,Épinal,Papeterie,Classeur,1,4.9
+2025-09-18,1401,Metz,Informatique,Souris,1,19.9
+2025-09-19,1402,Metz,Jeux,Puzzle,3,16.0
+2025-09-19,1403,Nancy,Papeterie,Agenda,3,12.0
+2025-09-19,1404,Strasbourg,Papeterie,Classeur,2,4.9
+2025-09-19,1405,Nancy,Livres,Dictionnaire,2,24.0
+2025-09-20,1406,Nancy,Papeterie,Stylo,1,1.2
+2025-09-20,1407,Nancy,Papeterie,Agenda,2,12.0
+2025-09-20,1408,Strasbourg,Informatique,Clé USB,3,9.9
+2025-09-23,1409,Nancy,Papeterie,Agenda,1,12.0
+2025-09-23,1410,Épinal,Papeterie,Stylo,5,1.2
+2025-09-23,1411,Metz,Papeterie,Agenda,1,12.0
+2025-09-23,1412,Metz,Papeterie,Stylo,3,1.2
+2025-09-23,1413,Strasbourg,Papeterie,Classeur,1,4.9
+2025-09-24,1414,Metz,Jeux,Puzzle,1,16.0
+2025-09-24,1415,Nancy,Papeterie,Cahier,1,3.5
+2025-09-24,1416,Strasbourg,Papeterie,Classeur,1,4.9
+2025-09-25,1417,Strasbourg,Jeux,Puzzle,1,16.0
+2025-09-25,1418,Nancy,Papeterie,Agenda,2,12.0
+2025-09-25,1419,Strasbourg,Papeterie,Classeur,1,4.9
+2025-09-25,1420,Metz,Papeterie,Stylo,2,1.2
+2025-09-26,1421,Metz,Papeterie,Cahier,1,3.5
+2025-09-26,1422,Strasbourg,Papeterie,Cahier,5,3.5
+2025-09-26,1423,Metz,Papeterie,Classeur,1,4.9
+2025-09-27,1424,Metz,Papeterie,Classeur,1,4.9
+2025-09-27,1425,Strasbourg,Livres,Manga,10,7.2
+2025-09-27,1426,Nancy,Papeterie,Cahier,1,3.5
+2025-09-27,1427,Metz,Papeterie,Cahier,3,3.5
+2025-09-27,1428,Metz,Informatique,Souris,2,19.9
+2025-09-27,1429,Metz,Papeterie,Stylo,1,1.2
+2025-09-29,1430,Strasbourg,Papeterie,Classeur,1,4.9
+2025-09-30,1431,Nancy,Informatique,Clavier,2,34.9
+2025-09-30,1432,Metz,Papeterie,Classeur,2,4.9
+2025-09-30,1433,Metz,Papeterie,Cahier,2,3.5
+2025-09-30,1434,Strasbourg,Papeterie,Cahier,2,3.5
+2025-09-30,1435,Metz,Informatique,Clavier,1,34.9
+2025-10-01,1436,Épinal,Livres,BD,1,14.5
+2025-10-01,1437,Nancy,Informatique,Clavier,2,34.9
+2025-10-01,1438,Nancy,Papeterie,Classeur,2,4.9
+2025-10-02,1439,Strasbourg,Jeux,Jeu de société,2,32.0
+2025-10-03,1440,Épinal,Jeux,Jeu de cartes,1,9.0
+2025-10-03,1441,Strasbourg,Papeterie,Cahier,1,3.5
+2025-10-03,1442,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-10-04,1443,Nancy,Livres,Dictionnaire,1,24.0
+2025-10-04,1444,Strasbourg,Informatique,Souris,1,19.9
+2025-10-04,1445,Nancy,Papeterie,Stylo,1,1.2
+2025-10-06,1446,Metz,Livres,BD,2,14.5
+2025-10-06,1447,Metz,Papeterie,Cahier,1,3.5
+2025-10-06,1448,Metz,Papeterie,Stylo,1,1.2
+2025-10-08,1449,Strasbourg,Papeterie,Stylo,2,1.2
+2025-10-08,1450,Strasbourg,Papeterie,Stylo,5,1.2
+2025-10-08,1451,Strasbourg,Informatique,Souris,1,19.9
+2025-10-08,1452,Épinal,Jeux,Jeu de société,1,32.0
+2025-10-09,1453,Nancy,Papeterie,Classeur,1,4.9
+2025-10-10,1454,Épinal,Jeux,Puzzle,1,16.0
+2025-10-10,1455,Nancy,Papeterie,Cahier,1,3.5
+2025-10-11,1456,Strasbourg,Papeterie,Classeur,2,4.9
+2025-10-11,1457,Strasbourg,Jeux,Jeu de société,1,32.0
+2025-10-13,1458,Metz,Informatique,Casque,1,49.0
+2025-10-13,1459,Nancy,Jeux,Jeu de société,2,32.0
+2025-10-13,1460,Strasbourg,Jeux,Jeu de société,2,32.0
+2025-10-15,1461,Nancy,Papeterie,Classeur,2,4.9
+2025-10-15,1462,Metz,Jeux,Jeu de société,1,32.0
+2025-10-15,1463,Nancy,Papeterie,Stylo,1,1.2
+2025-10-16,1464,Strasbourg,Papeterie,Cahier,1,3.5
+2025-10-16,1465,Metz,Informatique,Clavier,2,34.9
+2025-10-18,1466,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-10-18,1467,Épinal,Papeterie,Stylo,2,1.2
+2025-10-21,1468,Metz,Jeux,Jeu de société,10,32.0
+2025-10-21,1469,Metz,Informatique,Souris,1,19.9
+2025-10-22,1470,Nancy,Jeux,Jeu de société,1,32.0
+2025-10-22,1471,Metz,Informatique,Clé USB,1,9.9
+2025-10-22,1472,Épinal,Papeterie,Classeur,3,4.9
+2025-10-23,1473,Metz,Jeux,Jeu de société,1,32.0
+2025-10-23,1474,Nancy,Papeterie,Classeur,2,4.9
+2025-10-25,1475,Strasbourg,Jeux,Jeu de société,2,32.0
+2025-10-25,1476,Nancy,Informatique,Clé USB,1,9.9
+2025-10-27,1477,Nancy,Papeterie,Stylo,2,1.2
+2025-10-27,1478,Strasbourg,Papeterie,Classeur,4,4.9
+2025-10-27,1479,Nancy,Informatique,Clé USB,1,9.9
+2025-10-28,1480,Nancy,Papeterie,Stylo,3,1.2
+2025-10-28,1481,Metz,Papeterie,Classeur,1,4.9
+2025-10-29,1482,Metz,Livres,Manga,1,7.2
+2025-10-29,1483,Strasbourg,Informatique,Clavier,1,34.9
+2025-10-30,1484,Metz,Jeux,Jeu de société,2,32.0
+2025-10-30,1485,Strasbourg,Jeux,Jeu de société,2,32.0
+2025-10-30,1486,Nancy,Livres,Roman,2,8.5
+2025-10-31,1487,Nancy,Jeux,Jeu de cartes,4,9.0
+2025-10-31,1488,Strasbourg,Informatique,Souris,1,19.9
+2025-11-01,1489,Nancy,Livres,Roman,3,8.5
+2025-11-03,1490,Strasbourg,Jeux,Puzzle,3,16.0
+2025-11-03,1491,Metz,Informatique,Casque,2,49.0
+2025-11-03,1492,Metz,Jeux,Jeu de cartes,1,9.0
+2025-11-04,1493,Nancy,Papeterie,Stylo,1,1.2
+2025-11-04,1494,Metz,Papeterie,Classeur,10,4.9
+2025-11-04,1495,Nancy,Papeterie,Stylo,10,1.2
+2025-11-04,1496,Strasbourg,Livres,Manga,1,7.2
+2025-11-05,1497,Metz,Papeterie,Cahier,3,3.5
+2025-11-05,1498,Metz,Informatique,Souris,3,19.9
+2025-11-05,1499,Metz,Papeterie,Stylo,1,1.2
+2025-11-05,1500,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-11-05,1501,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-11-06,1502,Nancy,Informatique,Casque,3,49.0
+2025-11-06,1503,Nancy,Papeterie,Cahier,3,3.5
+2025-11-06,1504,Metz,Livres,Dictionnaire,1,24.0
+2025-11-06,1505,Épinal,Livres,Dictionnaire,1,24.0
+2025-11-06,1506,Metz,Informatique,Clavier,1,34.9
+2025-11-07,1507,Épinal,Jeux,Puzzle,1,16.0
+2025-11-08,1508,Nancy,Informatique,Casque,2,49.0
+2025-11-08,1509,Nancy,Jeux,Jeu de société,2,32.0
+2025-11-11,1510,Metz,Informatique,Casque,1,49.0
+2025-11-12,1511,Metz,Informatique,Clé USB,2,9.9
+2025-11-12,1512,Nancy,Livres,BD,1,14.5
+2025-11-12,1513,Metz,Papeterie,Agenda,1,12.0
+2025-11-13,1514,Nancy,Papeterie,Classeur,1,4.9
+2025-11-13,1515,Metz,Livres,Manga,2,7.2
+2025-11-13,1516,Metz,Jeux,Jeu de cartes,1,9.0
+2025-11-14,1517,Strasbourg,Jeux,Jeu de société,4,32.0
+2025-11-14,1518,Metz,Jeux,Jeu de société,3,32.0
+2025-11-14,1519,Metz,Jeux,Puzzle,1,16.0
+2025-11-14,1520,Nancy,Papeterie,Agenda,3,12.0
+2025-11-15,1521,Metz,Papeterie,Cahier,2,3.5
+2025-11-17,1522,Épinal,Papeterie,Stylo,1,1.2
+2025-11-17,1523,Strasbourg,Livres,Dictionnaire,10,24.0
+2025-11-17,1524,Metz,Livres,BD,2,14.5
+2025-11-17,1525,Strasbourg,Informatique,Casque,1,49.0
+2025-11-17,1526,Nancy,Jeux,Jeu de société,1,32.0
+2025-11-18,1527,Épinal,Papeterie,Stylo,5,1.2
+2025-11-18,1528,Metz,Informatique,Souris,2,19.9
+2025-11-18,1529,Metz,Livres,Dictionnaire,4,24.0
+2025-11-18,1530,Metz,Jeux,Puzzle,2,16.0
+2025-11-18,1531,Épinal,Jeux,Puzzle,4,16.0
+2025-11-19,1532,Nancy,Jeux,Jeu de cartes,5,9.0
+2025-11-19,1533,Strasbourg,Informatique,Clé USB,4,9.9
+2025-11-19,1534,Épinal,Informatique,Clé USB,2,9.9
+2025-11-20,1535,Metz,Jeux,Jeu de société,2,32.0
+2025-11-20,1536,Nancy,Livres,Dictionnaire,2,24.0
+2025-11-20,1537,Metz,Informatique,Clavier,5,34.9
+2025-11-20,1538,Metz,Jeux,Jeu de cartes,1,9.0
+2025-11-21,1539,Metz,Jeux,Jeu de société,1,32.0
+2025-11-21,1540,Metz,Livres,Roman,3,8.5
+2025-11-21,1541,Épinal,Jeux,Puzzle,5,16.0
+2025-11-22,1542,Strasbourg,Informatique,Clé USB,2,9.9
+2025-11-24,1543,Metz,Informatique,Casque,1,49.0
+2025-11-24,1544,Nancy,Papeterie,Agenda,1,12.0
+2025-11-24,1545,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-11-24,1546,Metz,Livres,Manga,4,7.2
+2025-11-25,1547,Metz,Livres,Dictionnaire,2,24.0
+2025-11-25,1548,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-11-25,1549,Strasbourg,Papeterie,Cahier,1,3.5
+2025-11-26,1550,Épinal,Informatique,Casque,3,49.0
+2025-11-26,1551,Nancy,Livres,Dictionnaire,4,24.0
+2025-11-26,1552,Nancy,Informatique,Clavier,1,34.9
+2025-11-26,1553,Nancy,Papeterie,Classeur,2,4.9
+2025-11-26,1554,Metz,Papeterie,Classeur,5,4.9
+2025-11-27,1555,Nancy,Papeterie,Stylo,1,1.2
+2025-11-28,1556,Strasbourg,Papeterie,Agenda,1,12.0
+2025-11-28,1557,Épinal,Papeterie,Classeur,2,4.9
+2025-11-28,1558,Strasbourg,Informatique,Casque,1,49.0
+2025-11-28,1559,Strasbourg,Informatique,Casque,1,49.0
+2025-11-28,1560,Metz,Jeux,Puzzle,2,16.0
+2025-11-29,1561,Metz,Papeterie,Stylo,1,1.2
+2025-11-29,1562,Strasbourg,Informatique,Clavier,4,34.9
+2025-12-01,1563,Nancy,Jeux,Jeu de société,1,32.0
+2025-12-01,1564,Strasbourg,Jeux,Jeu de cartes,5,9.0
+2025-12-02,1565,Nancy,Jeux,Jeu de société,2,32.0
+2025-12-02,1566,Nancy,Jeux,Puzzle,4,16.0
+2025-12-02,1567,Nancy,Jeux,Jeu de société,4,32.0
+2025-12-02,1568,Metz,Papeterie,Cahier,1,3.5
+2025-12-02,1569,Nancy,Jeux,Puzzle,1,16.0
+2025-12-02,1570,Metz,Papeterie,Classeur,4,4.9
+2025-12-03,1571,Metz,Papeterie,Cahier,1,3.5
+2025-12-03,1572,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-12-03,1573,Strasbourg,Jeux,Jeu de cartes,2,9.0
+2025-12-03,1574,Épinal,Jeux,Puzzle,2,16.0
+2025-12-03,1575,Metz,Jeux,Jeu de société,1,32.0
+2025-12-05,1576,Strasbourg,Informatique,Clé USB,10,9.9
+2025-12-05,1577,Metz,Jeux,Puzzle,4,16.0
+2025-12-05,1578,Metz,Jeux,Puzzle,1,16.0
+2025-12-05,1579,Metz,Jeux,Puzzle,1,16.0
+2025-12-06,1580,Nancy,Informatique,Casque,1,49.0
+2025-12-06,1581,Metz,Jeux,Puzzle,1,16.0
+2025-12-09,1582,Nancy,Jeux,Jeu de société,2,32.0
+2025-12-09,1583,Metz,Jeux,Jeu de société,1,32.0
+2025-12-09,1584,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-12-09,1585,Strasbourg,Jeux,Jeu de société,1,32.0
+2025-12-10,1586,Metz,Jeux,Puzzle,2,16.0
+2025-12-10,1587,Metz,Papeterie,Agenda,4,12.0
+2025-12-10,1588,Strasbourg,Jeux,Puzzle,5,16.0
+2025-12-10,1589,Strasbourg,Jeux,Jeu de société,1,32.0
+2025-12-11,1590,Nancy,Informatique,Clavier,1,34.9
+2025-12-11,1591,Strasbourg,Jeux,Jeu de cartes,3,9.0
+2025-12-11,1592,Metz,Livres,Roman,3,8.5
+2025-12-11,1593,Strasbourg,Jeux,Puzzle,2,16.0
+2025-12-12,1594,Strasbourg,Jeux,Jeu de société,4,32.0
+2025-12-12,1595,Nancy,Livres,Roman,1,8.5
+2025-12-12,1596,Metz,Jeux,Jeu de cartes,1,9.0
+2025-12-12,1597,Metz,Informatique,Clavier,1,34.9
+2025-12-12,1598,Strasbourg,Jeux,Jeu de cartes,4,9.0
+2025-12-12,1599,Strasbourg,Jeux,Puzzle,2,16.0
+2025-12-12,1600,Strasbourg,Papeterie,Cahier,2,3.5
+2025-12-13,1601,Nancy,Livres,BD,2,14.5
+2025-12-13,1602,Nancy,Livres,Dictionnaire,2,24.0
+2025-12-13,1603,Metz,Informatique,Souris,1,19.9
+2025-12-15,1604,Nancy,Jeux,Jeu de cartes,10,9.0
+2025-12-15,1605,Nancy,Livres,BD,4,14.5
+2025-12-15,1606,Épinal,Jeux,Jeu de cartes,1,9.0
+2025-12-15,1607,Metz,Papeterie,Stylo,2,1.2
+2025-12-15,1608,Épinal,Jeux,Jeu de cartes,3,9.0
+2025-12-15,1609,Strasbourg,Papeterie,Classeur,2,4.9
+2025-12-16,1610,Strasbourg,Jeux,Jeu de cartes,2,9.0
+2025-12-17,1611,Nancy,Jeux,Jeu de société,1,32.0
+2025-12-17,1612,Strasbourg,Livres,Manga,1,7.2
+2025-12-17,1613,Strasbourg,Papeterie,Cahier,1,3.5
+2025-12-18,1614,Nancy,Jeux,Jeu de cartes,2,9.0
+2025-12-18,1615,Metz,Jeux,Puzzle,1,16.0
+2025-12-18,1616,Nancy,Papeterie,Stylo,2,1.2
+2025-12-18,1617,Nancy,Jeux,Jeu de cartes,1,9.0
+2025-12-18,1618,Metz,Jeux,Puzzle,3,16.0
+2025-12-18,1619,Strasbourg,Papeterie,Classeur,1,4.9
+2025-12-18,1620,Strasbourg,Jeux,Jeu de cartes,1,9.0
+2025-12-19,1621,Strasbourg,Jeux,Jeu de cartes,1,9.0
+2025-12-19,1622,Metz,Jeux,Jeu de cartes,2,9.0
+2025-12-19,1623,Nancy,Jeux,Puzzle,5,16.0
+2025-12-19,1624,Strasbourg,Jeux,Puzzle,1,16.0
+2025-12-19,1625,Épinal,Livres,Roman,1,8.5
+2025-12-20,1626,Épinal,Jeux,Jeu de société,3,32.0
+2025-12-20,1627,Strasbourg,Papeterie,Agenda,1,12.0
+2025-12-20,1628,Nancy,Jeux,Jeu de cartes,2,9.0
+2025-12-20,1629,Strasbourg,Papeterie,Classeur,2,4.9
+2025-12-22,1630,Strasbourg,Informatique,Clé USB,1,9.9
+2025-12-23,1631,Strasbourg,Jeux,Jeu de société,1,32.0
+2025-12-23,1632,Metz,Livres,Manga,1,7.2
+2025-12-23,1633,Strasbourg,Papeterie,Agenda,1,12.0
+2025-12-23,1634,Épinal,Jeux,Jeu de société,5,32.0
+2025-12-23,1635,Metz,Informatique,Casque,1,49.0
+2025-12-23,1636,Metz,Jeux,Puzzle,3,16.0
+2025-12-23,1637,Metz,Livres,Manga,1,7.2
+2025-12-23,1638,Nancy,Jeux,Jeu de cartes,10,9.0
+2025-12-24,1639,Metz,Papeterie,Cahier,10,3.5
+2025-12-24,1640,Metz,Jeux,Jeu de cartes,1,9.0
+2025-12-24,1641,Metz,Jeux,Jeu de société,4,32.0
+2025-12-25,1642,Épinal,Jeux,Jeu de société,5,32.0
+2025-12-25,1643,Nancy,Jeux,Puzzle,1,16.0
+2025-12-25,1644,Nancy,Informatique,Souris,1,19.9
+2025-12-25,1645,Nancy,Papeterie,Agenda,1,12.0
+2025-12-25,1646,Metz,Jeux,Puzzle,1,16.0
+2025-12-25,1647,Strasbourg,Jeux,Puzzle,1,16.0
+2025-12-25,1648,Metz,Jeux,Jeu de cartes,1,9.0
+2025-12-26,1649,Metz,Jeux,Jeu de société,1,32.0
+2025-12-26,1650,Nancy,Jeux,Puzzle,1,16.0
+2025-12-26,1651,Nancy,Jeux,Jeu de société,3,32.0
+2025-12-26,1652,Strasbourg,Jeux,Jeu de société,3,32.0
+2025-12-27,1653,Metz,Papeterie,Cahier,1,3.5
+2025-12-27,1654,Strasbourg,Informatique,Clé USB,1,9.9
+2025-12-29,1655,Metz,Informatique,Clé USB,3,9.9
+2025-12-29,1656,Nancy,Jeux,Jeu de société,1,32.0
+2025-12-29,1657,Strasbourg,Informatique,Souris,1,19.9
+2025-12-30,1658,Nancy,Jeux,Jeu de cartes,5,9.0
+2025-12-31,1659,Metz,Jeux,Jeu de cartes,2,9.0
+2025-12-31,1660,Strasbourg,Livres,Dictionnaire,2,24.0
