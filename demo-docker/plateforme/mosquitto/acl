@@ -1,0 +1,6 @@
+# The platform API reads and writes every board's topics
+user api
+topic readwrite cartes/#
+
+# Any other login is a board: only its own topics (%u = its login = its id)
+pattern readwrite cartes/%u/#

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parc de cartes</title>
+<style>
+  :root {
+    --ink: #111827; --soft: #6b7280; --rule: #e5e7eb; --bg: #f6f7f9; --card: #fff;
+    --ok: #15803d; --warning: #c2410c; --critical: #b91c1c; --offline: #6b7280; --accent: #1d4ed8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 -apple-system, "Helvetica Neue", sans-serif; color: var(--ink); background: var(--bg); }
+  header { background: #0f172a; color: #fff; padding: 18px 32px; display: flex; align-items: baseline; gap: 16px; }
+  header h1 { font-size: 18px; margin: 0; }
+  header span { color: #94a3b8; font-size: 13px; }
+  main { padding: 24px 32px; display: grid; grid-template-columns: 1fr 360px; gap: 24px; max-width: 1500px; }
+  .kpis { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .kpi { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 18px; }
+  .kpi b { font-size: 28px; display: block; }
+  .kpi span { color: var(--soft); font-size: 13px; }
+  .kpi.ok b { color: var(--ok); } .kpi.warning b { color: var(--warning); }
+  .kpi.critical b { color: var(--critical); } .kpi.offline b { color: var(--offline); }
+  .panel { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 18px; }
+  .panel h2 { font-size: 14px; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--soft);
+       padding: 6px 8px; border-bottom: 1px solid var(--ink); }
+  td { padding: 9px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  tr.client td { background: #f9fafb; font-weight: 600; padding-top: 14px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+  .dot.ok { background: var(--ok); } .dot.warning { background: var(--warning); }
+  .dot.critical { background: var(--critical); } .dot.offline { background: var(--offline); }
+  .problems { color: var(--soft); font-size: 13px; }
+  .problems.critical { color: var(--critical); } .problems.warning { color: var(--warning); }
+  code { font: 12px "SF Mono", Menlo, monospace; background: #f3f4f6; padding: 1px 5px; border-radius: 4px; }
+  .ota { font-size: 12px; } .ota.done { color: var(--ok); } .ota.failed, .ota.rolled_back { color: var(--critical); }
+  .side { display: flex; flex-direction: column; gap: 24px; }
+  label { display: block; font-size: 12px; color: var(--soft); margin: 10px 0 4px; }
+  select, input[type=text] { width: 100%; padding: 7px 9px; border: 1px solid var(--rule); border-radius: 6px; font: inherit; }
+  button { background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: 8px 14px; font: inherit; cursor: pointer; margin-top: 12px; }
+  button.secondary { background: #fff; color: var(--ink); border: 1px solid var(--rule); }
+  button:disabled { opacity: .5; cursor: default; }
+  .hint { font-size: 12px; color: var(--soft); margin-top: 8px; }
+  .events { max-height: 420px; overflow: auto; font-size: 13px; }
+  .event { padding: 7px 0; border-bottom: 1px solid var(--rule); }
+  .event time { color: var(--soft); font-size: 12px; margin-right: 6px; }
+  .event.critical { color: var(--critical); } .event.offline { color: var(--offline); }
+  .event.warning { color: var(--warning); } .event.ok { color: var(--ok); }
+</style>
+</head>
+<body>
+<header><h1>Parc de cartes radar</h1><span id="updated">connexion…</span></header>
+<main>
+  <div class="kpis">
+    <div class="kpi ok"><b id="k-ok">–</b><span>en bon état</span></div>
+    <div class="kpi warning"><b id="k-warning">–</b><span>à surveiller</span></div>
+    <div class="kpi critical"><b id="k-critical">–</b><span>en panne</span></div>
+    <div class="kpi offline"><b id="k-offline">–</b><span>hors ligne</span></div>
+  </div>
+
+  <div class="panel">
+    <h2>Cartes</h2>
+    <table>
+      <thead><tr><th></th><th>Carte</th><th>Site</th><th>Firmware</th><th>Dernier signal</th><th>État</th><th>Mise à jour</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <div class="side">
+    <div class="panel">
+      <h2>Mise à jour OTA</h2>
+      <label for="version">Version à installer</label>
+      <select id="version"></select>
+      <div class="hint" id="selection">Cochez les cartes à mettre à jour dans la liste.</div>
+      <button id="deploy" disabled>Déployer</button>
+      <button class="secondary" id="select-online">Cocher les cartes en ligne</button>
+      <label for="upload">Ajouter un firmware (.bin)</label>
+      <input type="text" id="new-version" placeholder="numéro de version, ex. 1.3.0">
+      <input type="file" id="upload" accept=".bin" style="margin-top:6px">
+      <button class="secondary" id="send-fw">Publier</button>
+      <div class="hint" id="fw-msg"></div>
+    </div>
+    <div class="panel">
+      <h2>Événements</h2>
+      <div class="events" id="events"></div>
+    </div>
+  </div>
+</main>
+
+<script>
+const selected = new Set();
+const labels = { ok: "bon état", warning: "à surveiller", critical: "en panne", offline: "hors ligne" };
+const otaLabels = { sent: "envoyée", downloading: "téléchargement", rebooting: "redémarrage",
+                    done: "installée", failed: "échec", rolled_back: "annulée (retour arrière)" };
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const ago = (now, t) => {
+  if (!t) return "jamais";
+  const s = Math.round(now - t);
+  return s < 60 ? `il y a ${s} s` : s < 3600 ? `il y a ${Math.round(s / 60)} min` : `il y a ${Math.round(s / 3600)} h`;
+};
+
+async function refresh() {
+  try {
+    const { now, cartes } = await (await fetch("/api/cartes")).json();
+    const counts = { ok: 0, warning: 0, critical: 0, offline: 0 };
+    cartes.forEach(c => counts[c.health]++);
+    for (const k in counts) document.getElementById(`k-${k}`).textContent = counts[k];
+
+    const byClient = {};
+    cartes.forEach(c => (byClient[c.client] ??= []).push(c));
+    let html = "";
+    for (const [client, list] of Object.entries(byClient)) {
+      html += `<tr class="client"><td colspan="7">${esc(client)}</td></tr>`;
+      for (const c of list) {
+        const ota = c.ota ? `<span class="ota ${c.ota.state}">${esc(c.ota.version)} : ${otaLabels[c.ota.state] ?? esc(c.ota.state)}</span>` : "";
+        html += `<tr>
+          <td><input type="checkbox" data-id="${esc(c.id)}" ${selected.has(c.id) ? "checked" : ""}></td>
+          <td><span class="dot ${c.health}"></span><code>${esc(c.id)}</code></td>
+          <td>${esc(c.site)}</td>
+          <td>${c.heartbeat.fw ? `<code>${esc(c.heartbeat.fw)}</code>` : "–"}</td>
+          <td>${ago(now, c.last_seen)}</td>
+          <td><div>${labels[c.health]}</div><div class="problems ${c.health}">${c.problems.map(esc).join("<br>")}</div></td>
+          <td>${ota}</td></tr>`;
+      }
+    }
+    document.getElementById("rows").innerHTML = html;
+    document.querySelectorAll("#rows input[type=checkbox]").forEach(box => box.onchange = () => {
+      box.checked ? selected.add(box.dataset.id) : selected.delete(box.dataset.id);
+      updateSelection();
+    });
+    window.lastCartes = cartes;
+    document.getElementById("updated").textContent = `mis à jour ${new Date().toLocaleTimeString("fr-FR")}`;
+
+    const events = await (await fetch("/api/events")).json();
+    document.getElementById("events").innerHTML = events.map(e =>
+      `<div class="event ${e.level}"><time>${new Date(e.t * 1000).toLocaleTimeString("fr-FR")}</time><code>${esc(e.carte)}</code> ${esc(e.message)}</div>`).join("");
+  } catch (err) {
+    document.getElementById("updated").textContent = "plateforme injoignable";
+  }
+}
+
+async function loadFirmwares() {
+  const list = await (await fetch("/api/firmwares")).json();
+  document.getElementById("version").innerHTML = list.slice().reverse()
+    .map(f => `<option value="${esc(f.version)}">${esc(f.version)} (${Math.round(f.size / 1024)} Ko)</option>`).join("");
+}
+
+function updateSelection() {
+  const n = selected.size;
+  document.getElementById("selection").textContent = n ? `${n} carte(s) sélectionnée(s).` : "Cochez les cartes à mettre à jour dans la liste.";
+  document.getElementById("deploy").disabled = n === 0;
+}
+
+document.getElementById("select-online").onclick = () => {
+  (window.lastCartes || []).filter(c => c.health !== "offline").forEach(c => selected.add(c.id));
+  updateSelection(); refresh();
+};
+
+document.getElementById("deploy").onclick = async () => {
+  const version = document.getElementById("version").value;
+  const res = await fetch("/api/deploy", { method: "POST", headers: { "Content-Type": "application/json" },
+                                           body: JSON.stringify({ version, cartes: [...selected] }) });
+  if (res.ok) { selected.clear(); updateSelection(); refresh(); }
+};
+
+document.getElementById("send-fw").onclick = async () => {
+  const version = document.getElementById("new-version").value.trim();
+  const file = document.getElementById("upload").files[0];
+  const msg = document.getElementById("fw-msg");
+  if (!version || !file) { msg.textContent = "Indiquez une version et choisissez un fichier."; return; }
+  const res = await fetch(`/api/firmwares/${encodeURIComponent(version)}`, { method: "PUT", body: file });
+  msg.textContent = res.ok ? `Version ${version} publiée.` : (await res.json()).error;
+  loadFirmwares(); refresh();
+};
+
+loadFirmwares();
+refresh();
+setInterval(refresh, 2000);
+</script>
+</body>
+</html>

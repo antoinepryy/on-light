@@ -1,0 +1,45 @@
+# Fleet platform: board health + OTA updates.
+#   docker compose up -d --build      then http://localhost:8000
+# Demo secrets come from .env (copy .env.example). Not for production as is:
+# no TLS on MQTT nor HTTP (see README, "Passer en production").
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2.0
+    entrypoint: ["sh", "/mosquitto/config/entrypoint.sh"]
+    environment:
+      API_MQTT_PASSWORD: ${API_MQTT_PASSWORD}
+    volumes:
+      - ./mosquitto:/mosquitto/config:ro
+      - ./config:/config:ro
+      - mosquitto-data:/mosquitto/data
+    ports:
+      - "1883:1883"        # real boards on the local network connect here
+
+  api:
+    build: ./api
+    environment:
+      API_MQTT_PASSWORD: ${API_MQTT_PASSWORD}
+      FIRMWARE_BASE_URL: ${FIRMWARE_BASE_URL:-http://api:8000}
+      OFFLINE_AFTER_S: ${OFFLINE_AFTER_S:-35}
+      ALERT_WEBHOOK: ${ALERT_WEBHOOK:-}
+    volumes:
+      - ./config:/config:ro
+      - ./firmwares:/firmwares
+      - api-data:/data
+    ports:
+      - "8000:8000"
+    depends_on: [mosquitto]
+
+  # Simulated boards, to try the platform without hardware
+  simulateur:
+    build: ./simulateur
+    environment:
+      HEARTBEAT_S: "10"
+      SCENARIOS: "C-0003:radar_off,C-0004:low_voltage,C-0005:lamp_worn,C-0006:power_cut"
+    volumes:
+      - ./config:/config:ro
+    depends_on: [mosquitto, api]
+
+volumes:
+  mosquitto-data:
+  api-data:

@@ -1,0 +1,20 @@
+# Real-time radar viewer: docker compose up --build, then open http://localhost:8080
+services:
+  gui:
+    build:
+      context: .
+      target: gui
+    ports:
+      - "8080:8080"
+
+  # Emulated boards (QEMU, compiled firmware), each with its own viewer.
+  # Only with --profile emulator:
+  #   docker compose --profile emulator up -d --build --scale carte=3 carte
+  # Viewers on http://localhost:8081, 8082, 8083 (one port per board, up to 5).
+  carte:
+    profiles: ["emulator"]
+    build:
+      context: .
+      target: emulator-gui
+    ports:
+      - "8081-8085:8080"
